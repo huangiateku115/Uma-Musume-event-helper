@@ -1,0 +1,6 @@
+{
+  "uma_musume": 341,
+  "support_card": 108,
+  "same_event": 14,
+  "last_updated": "2025-09-23T11:08:17.941035"
+}
